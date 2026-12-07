@@ -1,9 +1,9 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "Identifier": "e771b5df-47e5-43c1-8267-7f398c2de34b",
+  "Identifier": "f8b2136f-9576-41e5-aad4-b1aa034e50f7",
   "Sender": "weather@cwa.gov.tw",
-  "Sent": "2026-12-07T17:11:46+08:00",
+  "Sent": "2026-12-07T17:42:14+08:00",
   "Status": "Actual",
   "Scope": "Public",
   "MsgType": "Issue",
@@ -72,7 +72,7 @@
      "StartTime": "2026-12-07T18:00:00+08:00",
      "EndTime": "2026-12-11T18:00:00+08:00"
     },
-    "Update": "2026-12-07T17:11:46+08:00"
+    "Update": "2026-12-07T17:42:14+08:00"
    },
    "Locations": {
     "LocationsName": "桃園市",
@@ -2277,7 +2277,7 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "ProbabilityOfPrecipitation": "20"
+           "ProbabilityOfPrecipitation": "30"
           }
          },
          {
@@ -2506,8 +2506,8 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "Weather": "陰",
-           "WeatherCode": "07"
+           "Weather": "短暫雨",
+           "WeatherCode": "08"
           }
          },
          {
@@ -2767,7 +2767,7 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "WeatherDescription": "陰。降雨機率20%。溫度攝氏25至26度。舒適。偏西風 平均風速1-2級(每秒2公尺)。相對濕度76至79%。"
+           "WeatherDescription": "短暫雨。降雨機率30%。溫度攝氏25至26度。舒適。偏西風 平均風速1-2級(每秒2公尺)。相對濕度76至79%。"
           }
          },
          {
@@ -11019,7 +11019,7 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "ProbabilityOfPrecipitation": "20"
+           "ProbabilityOfPrecipitation": "30"
           }
          },
          {
@@ -11248,8 +11248,8 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "Weather": "多雲",
-           "WeatherCode": "04"
+           "Weather": "短暫雨",
+           "WeatherCode": "08"
           }
          },
          {
@@ -11509,7 +11509,7 @@
           "StartTime": "2026-12-07T18:00:00+08:00",
           "EndTime": "2026-12-07T21:00:00+08:00",
           "ElementValue": {
-           "WeatherDescription": "多雲。降雨機率20%。溫度攝氏24度。舒適。西南風 平均風速1-2級(每秒2公尺)。相對濕度87至89%。"
+           "WeatherDescription": "短暫雨。降雨機率30%。溫度攝氏24度。舒適。西南風 平均風速1-2級(每秒2公尺)。相對濕度87至89%。"
           }
          },
          {

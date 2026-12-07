@@ -8,7 +8,7 @@
       "StartTime": "2026-12-07T18:00:00+08:00",
       "EndTime": "2026-12-11T18:00:00+08:00"
     },
-    "update_time": "2026-12-07T17:11:46+08:00"
+    "update_time": "2026-12-07T17:42:14+08:00"
   },
   "focus": [
     "降雨",
@@ -18,8 +18,8 @@
     {
       "date": "2026-12-07",
       "rain": {
-        "city_max_pop": 20.0,
-        "city_avg_pop": 20.0
+        "city_max_pop": 30.0,
+        "city_avg_pop": 20.77
       },
       "wind": {
         "city_max_speed_mps": 3.0,
@@ -167,7 +167,7 @@
       },
       "rain": {
         "max_pop": 50.0,
-        "avg_pop": 29.44,
+        "avg_pop": 30.0,
         "peak_period": {
           "start_time": "2026-12-09T09:00:00+08:00",
           "end_time": "2026-12-09T12:00:00+08:00",
@@ -251,7 +251,7 @@
       },
       "rain": {
         "max_pop": 60.0,
-        "avg_pop": 30.0,
+        "avg_pop": 30.56,
         "peak_period": {
           "start_time": "2026-12-09T15:00:00+08:00",
           "end_time": "2026-12-09T18:00:00+08:00",
