@@ -1,9 +1,9 @@
 {
  "cwaopendata": {
   "@xmlns": "urn:cwa:gov:tw:cwacommon:0.1",
-  "Identifier": "36298d6a-6bb1-4939-9a68-ddadc517b51b",
+  "Identifier": "411ff7c4-b0e5-4b75-9368-2629f8db4012",
   "Sender": "weather@cwa.gov.tw",
-  "Sent": "2026-12-31T04:46:43+08:00",
+  "Sent": "2026-12-31T06:14:23+08:00",
   "Status": "Actual",
   "Scope": "Public",
   "MsgType": "Issue",
@@ -72,7 +72,7 @@
      "StartTime": "2026-12-31T06:00:00+08:00",
      "EndTime": "2027-01-04T06:00:00+08:00"
     },
-    "Update": "2026-12-31T04:46:43+08:00"
+    "Update": "2026-12-31T06:14:23+08:00"
    },
    "Locations": {
     "LocationsName": "桃園市",
