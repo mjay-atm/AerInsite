@@ -3,12 +3,12 @@
     "dataid": "D0047-005",
     "dataset_description": "臺灣各縣市鄉鎮未來3天天氣預報",
     "locations_name": "桃園市",
-    "issue_time": "2027-01-02T05:00:00+08:00",
+    "issue_time": "2027-01-02T11:00:00+08:00",
     "valid_time": {
-      "StartTime": "2027-01-02T06:00:00+08:00",
-      "EndTime": "2027-01-06T06:00:00+08:00"
+      "StartTime": "2027-01-02T12:00:00+08:00",
+      "EndTime": "2027-01-06T12:00:00+08:00"
     },
-    "update_time": "2027-01-02T06:14:04+08:00"
+    "update_time": "2027-01-02T11:08:35+08:00"
   },
   "focus": [
     "降雨",
@@ -18,36 +18,36 @@
     {
       "date": "2027-01-02",
       "rain": {
-        "city_max_pop": 70.0,
-        "city_avg_pop": 21.41
+        "city_max_pop": 20.0,
+        "city_avg_pop": 10.19
       },
       "wind": {
         "city_max_speed_mps": 8.0,
-        "city_avg_speed_mps": 3.77,
+        "city_avg_speed_mps": 4.1,
         "city_max_beaufort": 5.0
       }
     },
     {
       "date": "2027-01-03",
       "rain": {
-        "city_max_pop": 20.0,
-        "city_avg_pop": 9.52
+        "city_max_pop": 10.0,
+        "city_avg_pop": 10.0
       },
       "wind": {
-        "city_max_speed_mps": 8.0,
-        "city_avg_speed_mps": 3.88,
-        "city_max_beaufort": 5.0
+        "city_max_speed_mps": 7.0,
+        "city_avg_speed_mps": 3.84,
+        "city_max_beaufort": 4.0
       }
     },
     {
       "date": "2027-01-04",
       "rain": {
-        "city_max_pop": 20.0,
-        "city_avg_pop": 4.81
+        "city_max_pop": 40.0,
+        "city_avg_pop": 7.6
       },
       "wind": {
-        "city_max_speed_mps": 10.0,
-        "city_avg_speed_mps": 4.09,
+        "city_max_speed_mps": 9.0,
+        "city_avg_speed_mps": 4.27,
         "city_max_beaufort": 5.0
       }
     }
@@ -55,70 +55,59 @@
   "top_concern_locations": {
     "rain": [
       {
-        "location_name": "大溪區",
-        "max_pop": 70.0,
-        "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 70.0
-        }
-      },
-      {
-        "location_name": "復興區",
-        "max_pop": 70.0,
-        "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 70.0
-        }
-      },
-      {
-        "location_name": "八德區",
-        "max_pop": 60.0,
-        "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 60.0
-        }
-      },
-      {
-        "location_name": "龍潭區",
-        "max_pop": 60.0,
-        "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 60.0
-        }
-      },
-      {
         "location_name": "桃園區",
-        "max_pop": 20.0,
+        "max_pop": 40.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
+        }
+      },
+      {
+        "location_name": "中壢區",
+        "max_pop": 40.0,
+        "peak_period": {
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
+        }
+      },
+      {
+        "location_name": "蘆竹區",
+        "max_pop": 40.0,
+        "peak_period": {
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
+        }
+      },
+      {
+        "location_name": "平鎮區",
+        "max_pop": 40.0,
+        "peak_period": {
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
+        }
+      },
+      {
+        "location_name": "大溪區",
+        "max_pop": 30.0,
+        "peak_period": {
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       }
     ],
     "wind": [
       {
         "location_name": "觀音區",
-        "max_speed_mps": 10.0,
+        "max_speed_mps": 9.0,
         "max_beaufort": 5.0,
         "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 10.0,
-          "beaufort": 5.0,
-          "direction": "東北風"
-        }
-      },
-      {
-        "location_name": "新屋區",
-        "max_speed_mps": 8.0,
-        "max_beaufort": 5.0,
-        "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 8.0,
+          "data_time": "2027-01-04T21:00:00+08:00",
+          "speed_mps": 9.0,
           "beaufort": 5.0,
           "direction": "東北風"
         }
@@ -128,29 +117,40 @@
         "max_speed_mps": 7.0,
         "max_beaufort": 4.0,
         "peak_time": {
-          "data_time": "2027-01-03T12:00:00+08:00",
+          "data_time": "2027-01-02T12:00:00+08:00",
           "speed_mps": 7.0,
           "beaufort": 4.0,
           "direction": "東北風"
         }
       },
       {
-        "location_name": "楊梅區",
-        "max_speed_mps": 6.0,
+        "location_name": "新屋區",
+        "max_speed_mps": 7.0,
         "max_beaufort": 4.0,
         "peak_time": {
           "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 6.0,
+          "speed_mps": 7.0,
           "beaufort": 4.0,
           "direction": "東北風"
         }
       },
       {
-        "location_name": "蘆竹區",
+        "location_name": "中壢區",
         "max_speed_mps": 5.0,
         "max_beaufort": 3.0,
         "peak_time": {
-          "data_time": "2027-01-02T15:00:00+08:00",
+          "data_time": "2027-01-04T12:00:00+08:00",
+          "speed_mps": 5.0,
+          "beaufort": 3.0,
+          "direction": "偏東風"
+        }
+      },
+      {
+        "location_name": "楊梅區",
+        "max_speed_mps": 5.0,
+        "max_beaufort": 3.0,
+        "peak_time": {
+          "data_time": "2027-01-02T12:00:00+08:00",
           "speed_mps": 5.0,
           "beaufort": 3.0,
           "direction": "東北風"
@@ -166,19 +166,19 @@
         "lon": 121.293452
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 10.91,
+        "max_pop": 40.0,
+        "avg_pop": 9.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
         }
       },
       "wind": {
         "max_speed_mps": 4.0,
-        "avg_speed_mps": 2.95,
+        "avg_speed_mps": 3.3,
         "max_beaufort": 3.0,
-        "dominant_direction": "偏東風",
+        "dominant_direction": "東北風",
         "peak_time": {
           "data_time": "2027-01-02T15:00:00+08:00",
           "speed_mps": 4.0,
@@ -194,24 +194,24 @@
         "lon": 121.216919
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 10.45,
+        "max_pop": 40.0,
+        "avg_pop": 9.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
         }
       },
       "wind": {
-        "max_speed_mps": 4.0,
-        "avg_speed_mps": 3.27,
+        "max_speed_mps": 5.0,
+        "avg_speed_mps": 3.55,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-02T15:00:00+08:00",
-          "speed_mps": 4.0,
+          "data_time": "2027-01-04T12:00:00+08:00",
+          "speed_mps": 5.0,
           "beaufort": 3.0,
-          "direction": "東北風"
+          "direction": "偏東風"
         }
       }
     },
@@ -222,24 +222,24 @@
         "lon": 121.278915
       },
       "rain": {
-        "max_pop": 70.0,
-        "avg_pop": 12.73,
+        "max_pop": 30.0,
+        "avg_pop": 9.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 70.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
         "max_speed_mps": 4.0,
-        "avg_speed_mps": 2.86,
+        "avg_speed_mps": 3.05,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-04T12:00:00+08:00",
+          "data_time": "2027-01-04T09:00:00+08:00",
           "speed_mps": 4.0,
           "beaufort": 3.0,
-          "direction": "東北風"
+          "direction": "偏東風"
         }
       }
     },
@@ -250,23 +250,23 @@
         "lon": 121.137642
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 9.55,
+        "max_pop": 30.0,
+        "avg_pop": 9.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
-        "max_speed_mps": 6.0,
-        "avg_speed_mps": 4.41,
-        "max_beaufort": 4.0,
+        "max_speed_mps": 5.0,
+        "avg_speed_mps": 4.4,
+        "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 6.0,
-          "beaufort": 4.0,
+          "data_time": "2027-01-02T12:00:00+08:00",
+          "speed_mps": 5.0,
+          "beaufort": 3.0,
           "direction": "東北風"
         }
       }
@@ -278,21 +278,21 @@
         "lon": 121.287054
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 10.0,
+        "max_pop": 40.0,
+        "avg_pop": 9.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
         }
       },
       "wind": {
         "max_speed_mps": 5.0,
-        "avg_speed_mps": 3.95,
+        "avg_speed_mps": 4.4,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-02T15:00:00+08:00",
+          "data_time": "2027-01-02T12:00:00+08:00",
           "speed_mps": 5.0,
           "beaufort": 3.0,
           "direction": "東北風"
@@ -307,20 +307,20 @@
       },
       "rain": {
         "max_pop": 20.0,
-        "avg_pop": 9.55,
+        "avg_pop": 8.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
+          "start_time": "2027-01-04T18:00:00+08:00",
+          "end_time": "2027-01-04T21:00:00+08:00",
           "pop": 20.0
         }
       },
       "wind": {
         "max_speed_mps": 7.0,
-        "avg_speed_mps": 5.95,
+        "avg_speed_mps": 6.15,
         "max_beaufort": 4.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-03T12:00:00+08:00",
+          "data_time": "2027-01-02T12:00:00+08:00",
           "speed_mps": 7.0,
           "beaufort": 4.0,
           "direction": "東北風"
@@ -334,21 +334,21 @@
         "lon": 121.32969
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 12.27,
+        "max_pop": 30.0,
+        "avg_pop": 9.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
         "max_speed_mps": 4.0,
-        "avg_speed_mps": 2.68,
+        "avg_speed_mps": 3.15,
         "max_beaufort": 3.0,
         "dominant_direction": "偏東風",
         "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
+          "data_time": "2027-01-04T12:00:00+08:00",
           "speed_mps": 4.0,
           "beaufort": 3.0,
           "direction": "偏東風"
@@ -362,17 +362,17 @@
         "lon": 121.276395
       },
       "rain": {
-        "max_pop": 60.0,
-        "avg_pop": 13.18,
+        "max_pop": 30.0,
+        "avg_pop": 9.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 60.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
         "max_speed_mps": 4.0,
-        "avg_speed_mps": 3.0,
+        "avg_speed_mps": 3.1,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
@@ -390,17 +390,17 @@
         "lon": 121.214096
       },
       "rain": {
-        "max_pop": 60.0,
-        "avg_pop": 11.82,
+        "max_pop": 30.0,
+        "avg_pop": 9.0,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 60.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
         "max_speed_mps": 4.0,
-        "avg_speed_mps": 3.27,
+        "avg_speed_mps": 3.3,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
@@ -418,21 +418,21 @@
         "lon": 121.209999
       },
       "rain": {
-        "max_pop": 20.0,
-        "avg_pop": 9.55,
+        "max_pop": 40.0,
+        "avg_pop": 9.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 20.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 40.0
         }
       },
       "wind": {
         "max_speed_mps": 5.0,
-        "avg_speed_mps": 3.41,
+        "avg_speed_mps": 3.5,
         "max_beaufort": 3.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
+          "data_time": "2027-01-04T12:00:00+08:00",
           "speed_mps": 5.0,
           "beaufort": 3.0,
           "direction": "東北風"
@@ -447,22 +447,22 @@
       },
       "rain": {
         "max_pop": 20.0,
-        "avg_pop": 8.64,
+        "avg_pop": 8.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
+          "start_time": "2027-01-04T18:00:00+08:00",
+          "end_time": "2027-01-04T21:00:00+08:00",
           "pop": 20.0
         }
       },
       "wind": {
-        "max_speed_mps": 8.0,
-        "avg_speed_mps": 5.18,
-        "max_beaufort": 5.0,
+        "max_speed_mps": 7.0,
+        "avg_speed_mps": 5.2,
+        "max_beaufort": 4.0,
         "dominant_direction": "東北風",
         "peak_time": {
           "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 8.0,
-          "beaufort": 5.0,
+          "speed_mps": 7.0,
+          "beaufort": 4.0,
           "direction": "東北風"
         }
       }
@@ -475,21 +475,21 @@
       },
       "rain": {
         "max_pop": 20.0,
-        "avg_pop": 8.64,
+        "avg_pop": 8.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
+          "start_time": "2027-01-04T18:00:00+08:00",
+          "end_time": "2027-01-04T21:00:00+08:00",
           "pop": 20.0
         }
       },
       "wind": {
-        "max_speed_mps": 10.0,
-        "avg_speed_mps": 7.77,
+        "max_speed_mps": 9.0,
+        "avg_speed_mps": 7.25,
         "max_beaufort": 5.0,
         "dominant_direction": "東北風",
         "peak_time": {
-          "data_time": "2027-01-04T15:00:00+08:00",
-          "speed_mps": 10.0,
+          "data_time": "2027-01-04T21:00:00+08:00",
+          "speed_mps": 9.0,
           "beaufort": 5.0,
           "direction": "東北風"
         }
@@ -502,21 +502,21 @@
         "lon": 121.34341
       },
       "rain": {
-        "max_pop": 70.0,
-        "avg_pop": 16.36,
+        "max_pop": 30.0,
+        "avg_pop": 9.5,
         "peak_period": {
-          "start_time": "2027-01-02T06:00:00+08:00",
-          "end_time": "2027-01-02T09:00:00+08:00",
-          "pop": 70.0
+          "start_time": "2027-01-04T21:00:00+08:00",
+          "end_time": "2027-01-05T00:00:00+08:00",
+          "pop": 30.0
         }
       },
       "wind": {
         "max_speed_mps": 3.0,
-        "avg_speed_mps": 2.27,
+        "avg_speed_mps": 2.45,
         "max_beaufort": 2.0,
         "dominant_direction": "偏東風",
         "peak_time": {
-          "data_time": "2027-01-03T09:00:00+08:00",
+          "data_time": "2027-01-03T06:00:00+08:00",
           "speed_mps": 3.0,
           "beaufort": 2.0,
           "direction": "偏東風"
